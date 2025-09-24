@@ -1,5 +1,7 @@
-# 🔋 Pilhas, Baterias e Fontes de Computador
 
+<img width="1089" height="603" alt="Captura aula eletronica basica" src="https://github.com/user-attachments/assets/951f4b4b-3a20-4b57-ba53-16c420835e02" />
+
+# 🔋 Pilhas, Baterias e Fontes de Computador
 ## 🔹 Pilhas e Baterias
 - **Pilha**: Sempre **1,5 V** ⚡  
 - **Bateria**: Qualquer coisa **acima de 1,5 V** é considerada **bateria** 🔋
