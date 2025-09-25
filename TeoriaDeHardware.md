@@ -128,4 +128,6 @@ upscan
 xt- extreme
 xtx- extreme max
 
-FE/Founders Edition- edição do fabricante 
+FE/Founders Edition- edição do fabricante
+ 
+as coisas que mais usam a vram é jogadores e inteligencia artificial
