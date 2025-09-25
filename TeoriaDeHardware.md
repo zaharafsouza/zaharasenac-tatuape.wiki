@@ -1,4 +1,4 @@
-# 🖥️ Aula do dia 09/09/2025  
+**# 🖥️ Aula do dia 09/09/2025  
 
 ## 📌 Componentes da Placa-Mãe  
 
@@ -112,8 +112,7 @@ PLACA MAE DA INTEL
 H- entrada
 b- intermediaria
 Z- topo de linha 
-
-AULA DO DIA 19/09/25
+**AULA DO DIA 19/09/25
 QUANTO TERMINA COM 50 É A MAIS BASICA 
 quanto termina com 60 é a intermediaria 
 quando termina com 70 é intermediaria para top 
@@ -130,4 +129,4 @@ xtx- extreme max
 
 FE/Founders Edition- edição do fabricante
  
-as coisas que mais usam a vram é jogadores e inteligencia artificial
+as coisas que mais usam a vram é jogadores e inteligencia artificial**
