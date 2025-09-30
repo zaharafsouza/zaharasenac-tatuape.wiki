@@ -200,3 +200,7 @@ Essas anotações ajudam a entender como identificar **categorias de placas-mãe
 | **FE / Founders Edition** | Edição oficial do fabricante |
 | **VRAM (uso principal)** | Jogos e Inteligência Artificial |
 
+1080p usa mto o processador, já 4k não usa tanto o processador, usa mais a placa de video
+Link para identificar gargalo
+https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbEs0WGNMNlVwR2phajNRT2JzeEdZa0N1MWFKQXxBQ3Jtc0tuWF84RU5Yb3lodE04bVY2WTZyaWw1ZXc4azdNV3BhZkNFaWdwWTlZa2ZQQlRURlhzdWt3RTltQi14VW5FRlAzQ1haZWVRakVZWVFRWGNiUm52dl9Kd3R0UlNvdzFNUGFfZmhsNTZaTDdmYVBfLURSdw&q=https%3A%2F%2Fpc-builds.com%2Fpt%2Fgames%2Fbottleneck-calculator%2F&v=VpJE4KD7CFs
+
