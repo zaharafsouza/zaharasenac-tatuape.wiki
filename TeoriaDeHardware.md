@@ -98,56 +98,60 @@ Se ele não for eficiente ou estiver sobrecarregado, pode superaquecer e comprom
 7-ATX
 8- SATA
 9- 
+ 
 
+# 📚 Resumo de Aulas – Hardware e Tecnologias (Setembro/2025)
 
-📚 Resumo das Aulas
-🖥️ 16/09/2025 – Placas-mãe
+Este repositório contém minhas anotações das aulas sobre **hardware de computadores**, focando em **placas-mãe, placas de vídeo e tecnologias gráficas**.  
 
-AMD
+---
 
-A → entrada
+## 🖥️ Aula do dia 16/09/2025 – Placas-mãe
 
-B → intermediária
+### 🔹 AMD
+- **A** → Linha de entrada (modelos básicos, custo mais acessível)  
+- **B** → Linha intermediária (bom custo-benefício, mais recursos)  
+- **X** → Topo de linha (alto desempenho, recursos avançados)  
 
-X → topo de linha
+### 🔹 Intel
+- **H** → Linha de entrada (voltada para uso básico)  
+- **B** → Linha intermediária (equilíbrio entre preço e desempenho)  
+- **Z** → Topo de linha (suporte a overclock e maiores recursos)  
 
-Intel
+---
 
-H → entrada
+## 🎮 Aula do dia 19/09/2025 – Placas de Vídeo (Séries 30, 40 e 50)
 
-B → intermediária
+As placas de vídeo da **NVIDIA GeForce** seguem um padrão de numeração que indica sua categoria:
 
-Z → topo de linha
+- Modelos terminados em **50** → Básicas (entrada)  
+- Modelos terminados em **60** → Intermediárias  
+- Modelos terminados em **70** → Intermediária para topo (quase high-end)  
 
-🖥️ 19/09/2025 – Placas de Vídeo (GeForce Séries 30, 40 e 50)
+---
 
-Final 50 → mais básica
+## 🚀 Aula do dia 25/09/2025 – Tecnologias Gráficas e Termos
 
-Final 60 → intermediária
+### 🔹 Tecnologias de Renderização
+- **NVIDIA → DLSS (Deep Learning Super Sampling)**  
+- **AMD → FSR (FidelityFX Super Resolution)**  
+- **Intel → Upscan**  
 
-Final 70 → intermediária para topo
+### 🔹 Sufixos das Placas AMD
+- **XT** → *Extreme*  
+- **XTX** → *Extreme Max*  
 
-🖥️ 25/09/2025 – Tecnologias e Termos
+### 🔹 Outros Termos Importantes
+- **FE (Founders Edition)** → Edição oficial do fabricante (modelo referência da NVIDIA).  
+- **VRAM (Video RAM)** → Memória usada principalmente por:  
+  - Jogos  
+  - Inteligência Artificial  
 
-NVIDIA → DLSS
+---
 
-AMD → FSR
+## ✅ Conclusão
+Essas anotações ajudam a entender como identificar **categorias de placas-mãe e de vídeo**, além de conhecer as principais **tecnologias gráficas** utilizadas pelas grandes fabricantes (**AMD, Intel e NVIDIA**).  
 
-Intel → Upscan
-
-🔹 Sufixos de placas AMD
-
-XT → Extreme
-
-XTX → Extreme Max
-
-🔹 FE (Founders Edition) → Edição oficial do fabricante
-
-🔹 Quem mais usa VRAM:
-
-Jogadores (games)
-
-Inteligência Artificial
 
 # 📚 Resumo das Aulas
 
