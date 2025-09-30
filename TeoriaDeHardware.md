@@ -204,3 +204,13 @@ Essas anotações ajudam a entender como identificar **categorias de placas-mãe
 Link para identificar gargalo
 https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbEs0WGNMNlVwR2phajNRT2JzeEdZa0N1MWFKQXxBQ3Jtc0tuWF84RU5Yb3lodE04bVY2WTZyaWw1ZXc4azdNV3BhZkNFaWdwWTlZa2ZQQlRURlhzdWt3RTltQi14VW5FRlAzQ1haZWVRakVZWVFRWGNiUm52dl9Kd3R0UlNvdzFNUGFfZmhsNTZaTDdmYVBfLURSdw&q=https%3A%2F%2Fpc-builds.com%2Fpt%2Fgames%2Fbottleneck-calculator%2F&v=VpJE4KD7CFs
 
+AULA DO DIA 30/09/25
+PC completo para fuLLHD competitivo até R$ 6.500,00:
+Processador: AMD Ryzen 5 5600GT, 3.6GHz (4.6GHz Turbo), 6-Cores 12-Threads, Cooler Wraith Stealth, AM4/ 789,00 reais/ link:https://www.terabyteshop.com.br/produto/27314/processador-amd-ryzen-5-5600gt-36ghz-46ghz-turbo-6-cores-12-threads-cooler-wraith-stealth-am4-100-100001488box
+Placa Mãe: Gigabyte A520M K V2, Chipset A520, AMD AM4, MATX, DDR4/ 429,00 reais/ Link:https://www.terabyteshop.com.br/produto/24707/placa-mae-gigabyte-a520m-k-v2-chipset-a520-amd-am4-matx-ddr4
+Water Cooler: PCYES Sangue Frio 3 ARGB Black Vulcan, 120mm, Intel-AMD, Preto/ 259 reais/ Link: https://www.terabyteshop.com.br/produto/28777/water-cooler-pcyes-sangue-frio-3-argb-black-vulcan-120mm-intel-amd-preto-argbsf3120br
+Memória: DDR4 Geil Orion RGB, 8GB, 3200MHz, Gray, GAOSG48GB3200C16BSC/R$ 156,15/ Link: https://www.terabyteshop.com.br/produto/16831/memoria-ddr4-geil-orion-rgb-edicao-amd-8gb-3200mhz-gray-gaosg48gb3200c16bsc
+Placa de Vídeo:Asus Dual NVIDIA GeForce RTX 5050 OC, 8GB, GDDR6, DLSS, Ray Tracing/ R$ 1.899,90/ Link:https://www.terabyteshop.com.br/produto/37167/placa-de-video-asus-dual-nvidia-geforce-rtx-5050-oc-8gb-gddr6-dlss-ray-tracing-dual-rtx5050-o8g  
+SSD: Adata SU650, 240GB, Sata III, Leitura 520MBs e Gravação 450MBs/ R$ 115,90/ Link:https://www.terabyteshop.com.br/produto/10527/ssd-adata-su650-240gb-asu650ss-240gt-r-sata-6gbs-25-pol-leitura-520mbs-gravacao-450mbs
+Fonte: Gamemax GS600, 600W, 80 Plus White, PFC Ativo/ R$ 249,90/ link:https://www.terabyteshop.com.br/produto/17493/fonte-gamemax-gs600-600w-80-plus-white-pfc-ativo
+Gabinete Gamer Montech X2 MESH, Mid Tower, Vidro Temperado, Black, ATX, Sem Fonte, Com 3 Fans Rainbow/R$ 214,20/ link:https://www.terabyteshop.com.br/produto/18479/gabinete-gamer-montech-x2-mesh-mid-tower-vidro-temperado-black-atx-sem-fonte-com-3-fans-rgb
