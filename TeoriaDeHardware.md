@@ -214,3 +214,5 @@ Placa de Vídeo:Asus Dual NVIDIA GeForce RTX 5050 OC, 8GB, GDDR6, DLSS, Ray Trac
 SSD: Adata SU650, 240GB, Sata III, Leitura 520MBs e Gravação 450MBs/ R$ 115,90/ Link:https://www.terabyteshop.com.br/produto/10527/ssd-adata-su650-240gb-asu650ss-240gt-r-sata-6gbs-25-pol-leitura-520mbs-gravacao-450mbs
 Fonte: Gamemax GS600, 600W, 80 Plus White, PFC Ativo/ R$ 249,90/ link:https://www.terabyteshop.com.br/produto/17493/fonte-gamemax-gs600-600w-80-plus-white-pfc-ativo
 Gabinete Gamer Montech X2 MESH, Mid Tower, Vidro Temperado, Black, ATX, Sem Fonte, Com 3 Fans Rainbow/R$ 214,20/ link:https://www.terabyteshop.com.br/produto/18479/gabinete-gamer-montech-x2-mesh-mid-tower-vidro-temperado-black-atx-sem-fonte-com-3-fans-rgb
+
+PC completo para 1440 
