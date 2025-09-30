@@ -100,33 +100,99 @@ Se ele não for eficiente ou estiver sobrecarregado, pode superaquecer e comprom
 9- 
 
 
+📚 Resumo das Aulas
+🖥️ 16/09/2025 – Placas-mãe
 
+AMD
 
-AULA DO DIA 16/09/2025 
-PLACAS MAE DA AMD
-A- entrada 
-B- intermediario
-X- topo de linha 
+A → entrada
 
-PLACA MAE DA INTEL
-H- entrada
-b- intermediaria
-Z- topo de linha 
-**AULA DO DIA 19/09/25
-QUANTO TERMINA COM 50 É A MAIS BASICA 
-quanto termina com 60 é a intermediaria 
-quando termina com 70 é intermediaria para top 
+B → intermediária
 
-AULA DO DIA 25/09/25
-nvidia- dlss
-amd- fsr
-intel- 
+X → topo de linha
 
-upscan
+Intel
 
-xt- extreme
-xtx- extreme max
+H → entrada
 
-FE/Founders Edition- edição do fabricante
- 
-as coisas que mais usam a vram é jogadores e inteligencia artificial**
+B → intermediária
+
+Z → topo de linha
+
+🖥️ 19/09/2025 – Placas de Vídeo (GeForce Séries 30, 40 e 50)
+
+Final 50 → mais básica
+
+Final 60 → intermediária
+
+Final 70 → intermediária para topo
+
+🖥️ 25/09/2025 – Tecnologias e Termos
+
+NVIDIA → DLSS
+
+AMD → FSR
+
+Intel → Upscan
+
+🔹 Sufixos de placas AMD
+
+XT → Extreme
+
+XTX → Extreme Max
+
+🔹 FE (Founders Edition) → Edição oficial do fabricante
+
+🔹 Quem mais usa VRAM:
+
+Jogadores (games)
+
+Inteligência Artificial
+
+# 📚 Resumo das Aulas
+
+## 🖥️ Placas-mãe
+
+| Fabricante | Entrada | Intermediária | Topo de linha |
+|------------|---------|---------------|---------------|
+| **AMD**    | A       | B             | X             |
+| **Intel**  | H       | B             | Z             |
+
+---
+
+## 🖥️ Séries de Placas de Vídeo (GeForce 30, 40 e 50)
+
+| Final do modelo | Categoria                |
+|------------------|--------------------------|
+| **50**           | Básica                  |
+| **60**           | Intermediária           |
+| **70**           | Intermediária / Topo    |
+
+---
+
+## 🖥️ Tecnologias e Termos
+
+| Fabricante | Tecnologia |
+|------------|------------|
+| **NVIDIA** | DLSS       |
+| **AMD**    | FSR        |
+| **Intel**  | Upscan     |
+
+---
+
+## 🔹 Sufixos AMD
+
+| Sufixo | Significado    |
+|--------|----------------|
+| **XT** | Extreme        |
+| **XTX**| Extreme Max    |
+
+---
+
+## 🔹 Outros Termos
+
+| Termo | Significado                              |
+|-------|------------------------------------------|
+| **FE / Founders Edition** | Edição oficial do fabricante |
+| **VRAM (uso principal)** | Jogos e Inteligência Artificial |
+
