@@ -243,3 +243,18 @@ https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbEs
 
 
 PC completo para 1440 
+
+
+
+
+
+
+# 💻 Aula do dia 07/10/25  
+### Comparativo de SSDs SATA (2,5")
+
+| 🧩 **Modelo** | 🏢 **Marca / Linha** | ⚙️ **Desempenho (Leitura / Gravação)** | 💰 **Preço Estimado*** | 🖥️ **Uso Recomendado** |
+| :------------ | :------------------ | :------------------------------------ | :-------------------- | :--------------------- |
+| **[Crucial BX500 SSD](https://www.crucial.com/ssd/bx500/)** | Crucial (Micron) | ~ **550 MB/s** leitura / ~ **500 MB/s** gravação | ~ **R$ 170** (240 GB) | Ideal para sistema operacional, programas e uso geral em PCs / notebooks |
+| **[Kingston A400 SSD](https://www.kingston.com/br/ssd/a400-ssd)** | Kingston | ~ **500 MB/s** leitura / ~ **450 MB/s** gravação | ~ **R$ 420** (480 GB) | Boa opção custo-benefício para uso misto de sistema e armazenamento de dados |
+
+> 💡 *Os valores podem variar conforme loja, capacidade e promoções vigentes.*
