@@ -266,4 +266,4 @@ TBW: total de TB(tera bits) que você consegue gravar sem danificar o SSD
 Crystal disk- app para ver a saude do SSD
 quanto mais bits gravados nas celulas mais degrada o TBW
 Fonte
-Quando a fonte tem um botão para trocar de 120 para 250v não são de boa qualidade  
+Quando a fonte tem um botão para trocar de 120 para 250v não são de boa qualidade   
