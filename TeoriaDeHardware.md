@@ -258,3 +258,8 @@ PC completo para 1440
 | **[Kingston A400 SSD](https://www.kingston.com/br/ssd/a400-ssd)** | Kingston | ~ **500 MB/s** leitura / ~ **450 MB/s** gravação | ~ **R$ 420** (480 GB) | Boa opção custo-benefício para uso misto de sistema e armazenamento de dados |
 
 > 💡 *Os valores podem variar conforme loja, capacidade e promoções vigentes.*
+
+
+AULA DO DIA 08/10/25
+MTBF: estimativa de duração 
+TBW: total de TB(tera bits) que você consegue gravar sem danificar o SSD
