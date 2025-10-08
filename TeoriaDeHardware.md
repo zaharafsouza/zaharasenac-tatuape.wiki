@@ -263,3 +263,5 @@ PC completo para 1440
 AULA DO DIA 08/10/25
 MTBF: estimativa de duração 
 TBW: total de TB(tera bits) que você consegue gravar sem danificar o SSD
+Crystal disk- app para ver a saude do SSD
+quanto mais bits gravados nas celulas mais degrada o TBW
