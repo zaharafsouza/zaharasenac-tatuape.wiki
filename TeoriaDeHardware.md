@@ -4,7 +4,7 @@
 
 <img width="606" height="607" alt="Placa-Mãe" src="https://github.com/user-attachments/assets/57741aaf-4f58-4b34-8123-a4afadfd23e9" />
 
-<img width="2400" height="2400" alt="b650m-aula-desenhado-do-LELE" src="https://github.com/user-attachments/assets/a755edaa-49d4-404f-bd6e-2e1dfb700ce4" />  
+<img width="606" height="607" alt="b650m-aula-desenhado-do-LELE" src="https://github.com/user-attachments/assets/a755edaa-49d4-404f-bd6e-2e1dfb700ce4" />  
 
 > 📝 **Observação:** a imagem acima corresponde à aula do dia **11/09/2025**.
 
@@ -12,7 +12,7 @@
 
 ## ⚡ VRM (Voltage Regulator Module)  
 
-<img width="1200" height="1200" alt="VRM" src="https://github.com/user-attachments/assets/8f17ff1b-e9aa-4b8e-ae66-868b84a3f523" />
+<img width="606" height="607" alt="VRM" src="https://github.com/user-attachments/assets/8f17ff1b-e9aa-4b8e-ae66-868b84a3f523" />
 
 - Quando o **VRM não consegue alimentar o processador**, ele esquenta e o sistema desliga.  
   → Esse fenômeno é chamado de **throttling**.  
