@@ -267,3 +267,8 @@ Crystal disk- app para ver a saude do SSD
 quanto mais bits gravados nas celulas mais degrada o TBW
 Fonte
 Quando a fonte tem um botão para trocar de 120 para 250v não são de boa qualidade   
+
+AULA DO DIA 14/10/25
+sites para calcular a potencia da fonte
+mal dimensionada: o pc reinicia 
+verde preto= botão de liga e desliga 
