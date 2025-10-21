@@ -272,3 +272,5 @@ AULA DO DIA 14/10/25
 sites para calcular a potencia da fonte
 mal dimensionada: o pc reinicia 
 verde preto= botão de liga e desliga 
+
+App para achar empregos: digi
