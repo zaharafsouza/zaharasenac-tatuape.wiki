@@ -20,10 +20,9 @@ Resumo dos principais **protocolos de rede** e suas funções.
 - **TFTP** – Transferência simples de arquivos.
 - **NTP** – Sincronização de horário na rede.
 
----
-
 📘 *Material básico para estudos de redes de computadores.*
 
+---
 
 📅 **Data da aula:** 28/01/20206
 HTTP/HTTPS---PORTA 80TC
